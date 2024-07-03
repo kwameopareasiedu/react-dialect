@@ -70,7 +70,7 @@ npx react-dialect generate
 Calling translation functions in JSX (E.g. `<span>{t("greeting")}</span>`) is not quite intuitive. I've found myself
 spending a good amount of time looking up values of translation keys. Also, for any text to be added, you'd have to
 add keys and values to multiple translation files. This can be quite tasking for the average developer who wants to
-build and awesome project
+build an awesome project.
 
 I know tools
 like [i18next-scanner](http://i18next.github.io/i18next-scanner), [i18next-parser](https://github.com/i18next/i18next-parser)
