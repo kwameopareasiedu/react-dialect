@@ -223,7 +223,8 @@ Congratulations! You've successfully integrated `react-dialect` into your workfl
   - [x] Optionally display a report of new keys found along with their file paths with `--show-report` flag ✅
 - [x] Implement a customizable `SwitchLanguage` component ✅
 - [x] Generate appropriate type declarations ✅
-- [ ] Implement JSX parsing in `Translate` component (Coming soon)
+- [ ] Handle pluralization in `Translate` component and `useTranslation` hook (Coming soon)
+- [ ] Implement JSX parsing in `Translate` component and `useTranslation` hook (Coming soon)
 - [ ] Provide a service to get values for translation keys (Coming soon)
 
 ## Supporting
