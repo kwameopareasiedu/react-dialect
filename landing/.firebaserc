@@ -1,5 +1,12 @@
 {
   "projects": {
-    "default": "react-dialect"
-  }
+    "default": "oparedotdev"
+  },
+  "targets": {
+    "oparedotdev": {
+      "hosting": {
+        "landing": ["reactdialectdocs"]
+      }
+   }
+ }
 }
